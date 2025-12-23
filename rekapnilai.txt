@@ -1,0 +1,3 @@
+Abas, 95.0, 90.0, 90.0
+Kokom, 100.0, 95.0, 90.0
+Data disimpan pada tanggal 2025-12-23 dan pada jam 19:19
